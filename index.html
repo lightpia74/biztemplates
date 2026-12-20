@@ -186,23 +186,16 @@ table.ptable td{font-size:7.1pt;line-height:1.32;padding:2pt 3pt;border-bottom:.
   <section class="card" id="buyCard">
     <h2 id="buyTitle"></h2>
     <p class="sub" id="buyText"></p>
-    <div class="row" id="buyBtns"></div>
+    <div class="row" id="buyBtns"><a class="buybtn" id="buyLink" href="https://ctee.kr/item/store/130917" target="_blank" rel="noopener">크티에서 구매 — 15,000원 (즉시 다운로드)</a><a class="ghost buybtn" href="https://code-market.kr/resources/비코드템플릿os-노션-엑셀-없이-쓰는-실무-템플릿-12종-자동-계산-markdown-csv-json--7uro" target="_blank" rel="noopener">코드마켓에서 보기</a></div>
   </section>
-  <section class="card" id="notify">
-    <h2 id="wlTitle"></h2>
-    <p class="sub" id="wlText"></p>
-    <form class="wlform" id="waitlist" action="https://docs.google.com/forms/d/e/1FAIpQLSfe7_yPEbS0BcstMWW1rj_3cm5A-BcM7YhglV_HrN8o5bDCvA/formResponse" method="post" target="_blank">
-      <input id="wlEmail" type="email" name="entry.1834814202" required autocomplete="email">
-      <button type="submit" class="primary" id="wlBtn"></button>
-    </form>
-  </section>
+  
   <!--/DEMO-ONLY-->
   <footer class="foot">비코드 템플릿 OS v1.0 — 모든 계산은 이 브라우저 안에서만 이루어집니다. 입력 내용은 서버로 전송되지 않습니다.</footer>
 </main>
 <!--DEMO-ONLY-->
 <script>
 window['__BT_DEMO'+'_LIMITS__']={"templates": 3, "rows": 8};
-window['__BT_DEMO'+'_MSG__']={"demoBanner": "<b>체험판 안내<\/b> — 체험판은 <b>12종 중 3종 템플릿<\/b>(사업계획서·견적서·회의록)과 <b>템플릿당 8행<\/b>까지 저장할 수 있고, <b>Markdown·CSV·JSON 내보내기<\/b>가 잠기며, <b>A4 PDF에 워터마크<\/b>가 표시됩니다. <b>정식판(19,000원 · 1회 결제)<\/b>은 12종 전체·무제한 행·내보내기 3종·JSON 복원·워터마크 0을 제공합니다. <button class=\"ghost sm\" id=\"demoReset\" type=\"button\">처음부터 시작<\/button>", "rowLimit": "체험판은 템플릿당 8행까지 추가할 수 있습니다. 정식판(19,000원)은 무제한입니다.", "tplLocked": "체험판은 12종 중 3종 템플릿만 열 수 있습니다. 정식판(19,000원)은 12종 전체를 제공합니다.", "lockedMd": "Markdown 내보내기는 정식판 기능입니다(19,000원 · 1회 결제).", "lockedCsv": "CSV 다운로드는 정식판 기능입니다(19,000원 · 1회 결제).", "lockedJson": "JSON 백업·복원은 정식판 기능입니다(19,000원 · 1회 결제).", "sampleLoadedDemo": "체험판 예시 데이터를 불러왔습니다 — 템플릿 3종, 템플릿당 8행까지 표시됩니다.", "printWatermark": "체험판 — 비코드 템플릿 OS 정식판 아님", "compareTitle": "체험판 vs 정식판", "compareRows": [["템플릿", "3종 (사업계획서·견적서·회의록)", "12종 전체"], ["템플릿당 항목 행", "8행까지", "무제한"], ["Markdown 내보내기", "잠김", "포함"], ["CSV 다운로드", "잠김", "포함"], ["JSON 백업·복원", "잠김", "포함"], ["A4 PDF 인쇄", "워터마크 포함", "워터마크 없음"], ["계정·클라우드·설치", "0", "0"], ["결제", "무료", "19,000원 · 1회 결제"]], "compareColTrial": "체험판", "compareColFull": "정식판(19,000원)", "buyTitle": "정식판 안내", "buyText": "정식판(19,000원 · 1회 결제)은 12종 템플릿 전체, 무제한 행, Markdown·CSV·JSON 내보내기와 복원, 워터마크 없는 A4 PDF를 제공합니다. 정식판은 판매 채널 등록 후 공개됩니다. 이메일을 남겨 주시면 공개 당일에 알려 드립니다. 입력한 이메일만 전송되고, 이 도구에 넣은 내용은 전송되지 않습니다.", "wlTitle": "정식판 출시 알림", "wlText": "정식판은 판매 채널 등록 후 공개됩니다. 이메일을 남겨 주시면 공개 당일에 알려 드립니다. 입력한 이메일만 전송되고, 이 도구에 넣은 내용은 전송되지 않습니다.", "wlPlaceholder": "알림 받을 이메일", "wlBtn": "정식판 출시 알림 신청", "wlOk": "신청했습니다. 정식판 공개 당일 알려 드리겠습니다.", "wlErr": "이메일 주소를 확인해 주세요.", "tplBadge": "체험판", "tplBadgeLocked": "정식판", "badgeFree": "무료 체험", "badgeLocked": "정식판"};
+window['__BT_DEMO'+'_MSG__']={"demoBanner": "<b>체험판 안내<\/b> — 체험판은 <b>12종 중 3종 템플릿<\/b>(사업계획서·견적서·회의록)과 <b>템플릿당 8행<\/b>까지 저장할 수 있고, <b>Markdown·CSV·JSON 내보내기<\/b>가 잠기며, <b>A4 PDF에 워터마크<\/b>가 표시됩니다. <b>정식판(크티 15,000원 · 1회 결제 평생 소장)<\/b>은 12종 전체·무제한 행·내보내기 3종·JSON 복원·워터마크 0을 제공합니다. <button class=\"ghost sm\" id=\"demoReset\" type=\"button\">처음부터 시작<\/button><a href=\"https://ctee.kr/item/store/130917\" target=\"_blank\" rel=\"noopener\" style=\"display:inline-block;margin-left:8px;font-weight:800;text-decoration:underline;white-space:nowrap\">정식판 구매 — 15,000원 →<\/a>", "rowLimit": "체험판은 템플릿당 8행까지 추가할 수 있습니다. 정식판(크티 15,000원)은 무제한입니다.", "tplLocked": "체험판은 12종 중 3종 템플릿만 열 수 있습니다. 정식판(크티 15,000원)은 12종 전체를 제공합니다.", "lockedMd": "Markdown 내보내기는 정식판 기능입니다(크티 15,000원 · 1회 결제).", "lockedCsv": "CSV 다운로드는 정식판 기능입니다(크티 15,000원 · 1회 결제).", "lockedJson": "JSON 백업·복원은 정식판 기능입니다(크티 15,000원 · 1회 결제).", "sampleLoadedDemo": "체험판 예시 데이터를 불러왔습니다 — 템플릿 3종, 템플릿당 8행까지 표시됩니다.", "printWatermark": "체험판 — 비코드 템플릿 OS 정식판 아님", "compareTitle": "체험판 vs 정식판", "compareRows": [["템플릿", "3종 (사업계획서·견적서·회의록)", "12종 전체"], ["템플릿당 항목 행", "8행까지", "무제한"], ["Markdown 내보내기", "잠김", "포함"], ["CSV 다운로드", "잠김", "포함"], ["JSON 백업·복원", "잠김", "포함"], ["A4 PDF 인쇄", "워터마크 포함", "워터마크 없음"], ["계정·클라우드·설치", "0", "0"], ["결제", "무료", "크티 15,000원 · 1회 결제"]], "compareColTrial": "체험판", "compareColFull": "정식판(크티 15,000원)", "buyTitle": "정식판 구매 — 15,000원", "buyText": "정식판(크티 15,000원 · 1회 결제)은 12종 템플릿 전체, 무제한 행, Markdown·CSV·JSON 내보내기와 복원, 워터마크 없는 A4 PDF를 제공합니다. 설치 없이 브라우저에서 즉시 사용 · 1회 결제 평생 소장 — 정식판은 지금 크티·코드마켓에서 판매 중이며, 크티는 결제 즉시 다운로드, 코드마켓은 평일 24시간 이내 판매자 전달입니다.", "wlTitle": "정식판 구매 안내", "wlText": "설치 없이 브라우저에서 즉시 사용 · 1회 결제 평생 소장 — 정식판은 지금 크티·코드마켓에서 판매 중이며, 크티는 결제 즉시 다운로드, 코드마켓은 평일 24시간 이내 판매자 전달입니다.", "wlPlaceholder": "알림 받을 이메일", "wlBtn": "정식판 구매", "wlOk": "크티·코드마켓에서 바로 구매하실 수 있습니다.", "wlErr": "이메일 주소를 확인해 주세요.", "tplBadge": "체험판", "tplBadgeLocked": "정식판", "badgeFree": "무료 체험", "badgeLocked": "정식판"};
 </script>
 <!--/DEMO-ONLY-->
 <script>var DEMO_FLAG=true;</script>
